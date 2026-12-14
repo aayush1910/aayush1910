@@ -37,6 +37,13 @@ At Enso Webworks I've tested 8+ products across **Android, iOS and web**, from n
 | **InfoConverse** | Secure scheduled video meetings | [App Store](https://apps.apple.com/us/app/infoconverse/id6754912381) · [Google Play](https://play.google.com/store/apps/details?id=com.infoconverse.app) |
 | **InfoQueries** | Private, unbiased AI-powered search | [App Store](https://apps.apple.com/us/app/infoqueries-private-ai-search/id6751334862) · [Google Play](https://play.google.com/store/apps/details?id=com.ensowebworks.infoqueries) |
 
+### 🏦 Banking projects – YES Bank (via Quality Kiosk)
+
+| Project | What it is | What I tested |
+|---|---|---|
+| **HRIMS Portal** | Employee reimbursement and travel management | Reimbursement claims, travel vouchers, travel history; UAT, SQL validation, Playwright/Katalon regression |
+| **Fund Transfer Policy & History** | Rules governing fund transfers and a full transfer history | Policy setup, transfer rules, transfer history accuracy; Postman API checks, SQL validation |
+
 ### 🛠️ Tech stack
 
 **Automation:** Playwright · Katalon Studio · BDD · Page Object Model
