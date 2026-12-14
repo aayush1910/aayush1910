@@ -13,9 +13,9 @@ I test across **Android, iOS and web**, build **Playwright** and **Katalon Studi
 ### 📊 Impact so far
 
 - **~40%** faster regression runs and **~80%** automation coverage with a hybrid BDD + Page Object Model framework
-- **1,500+** manual and automated test cases executed
+- **4,000+** manual and automated test cases executed
 - **20+** production releases supported with **zero critical** post-release defects
-- **300+** critical defects caught before production in banking applications
+- **450+** critical defects caught before production
 
 ### 📱 Products I've tested
 
