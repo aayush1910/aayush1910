@@ -42,7 +42,7 @@ At Enso Webworks I've tested 8+ products across **Android, iOS and web**, from n
 | Project | What it is | What I tested |
 |---|---|---|
 | **HRIMS Portal** | Employee reimbursement and travel management | Reimbursement claims, travel vouchers, travel history; UAT, SQL validation, Playwright/Katalon regression |
-| **Fund Transfer Policy & History** | Rules governing fund transfers and a full transfer history | Policy setup, transfer rules, transfer history accuracy; Postman API checks, SQL validation |
+| **Fund Transfer Policy & History** | Policies for NEFT and RTGS fund transfers, with a full transfer history | NEFT/RTGS policy setup and rules, transfer history accuracy; Postman API checks, SQL validation |
 
 ### 🛠️ Tech stack
 
